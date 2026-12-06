@@ -144,6 +144,7 @@ if (st != NEUROLORA_FAIL) {
 ```
 
 See full runnable examples:
+- **Full Firmware Integration (MeshCore Dual-Mode Fork):** [`offcats/MeshCore-NeuroLoRa`](https://github.com/offcats/MeshCore-NeuroLoRa) — tested live on Heltec ESP32-S3 + SX1262 under real urban `+40 dB` interference on `868.825 MHz` (`BW 250 kHz`, zero synthetic jammer: **`73%`** vs `33%` Stock `CR 4/5` and `47%` Stock `CR 4/8` at `-5.5 dB`, **`3×` stock** at `-9.7 dB` with live on-chip `int8` NN rescue in `60 ms`, `0` FP!)
 - **Arduino / PlatformIO + RadioLib (Heltec WiFi LoRa 32 V3):** [`examples/heltec_v3_radiolib/heltec_v3_radiolib.ino`](examples/heltec_v3_radiolib/heltec_v3_radiolib.ino)
 - **ESP-IDF C99 Component:** [`examples/esp_idf_sx1262/main.c`](examples/esp_idf_sx1262/main.c)
 
