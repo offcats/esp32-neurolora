@@ -1,0 +1,7 @@
+build/
+*.o
+*.a
+*.so
+*.dylib
+.DS_Store
+tests/test_neurolora

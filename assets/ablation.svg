@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 250" width="920" height="250">
+<defs><style>
+  .bg { fill: #0d1117; }
+  .title { fill: #f0f6fc; font: 700 16px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif; }
+  .sub { fill: #8b949e; font: 400 12px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif; }
+  .lbl { fill: #e6edf3; font: 600 12px ui-monospace,SFMono-Regular,Menlo,monospace; }
+  .val { fill: #f0f6fc; font: 700 12px ui-monospace,SFMono-Regular,Menlo,monospace; }
+</style></defs>
+<rect class="bg" width="920" height="250" rx="12"/>
+<text x="24" y="34" class="title">Ablation Study: Proving Real Neural Gain (26 Unseen Real RF Failed Frames, 0 FP)</text>
+<text x="24" y="53" class="sub">Identical soft-Viterbi erasure budget on 100% held-out USRP B200mini -&gt; Heltec SX1262 Hard-Viterbi failures (AWGN + Jammer)</text>
+<text x="24" y="92" class="lbl">Random Erasure Ordering</text>
+<rect x="285" y="78" width="490" height="20" rx="4" fill="#161b22"/>
+<rect x="285" y="78" width="134.6" height="20" rx="4" fill="#484f58"/>
+<text x="429.6" y="92" class="val">5/26 (19.2%)  FP=0</text>
+<text x="24" y="124" class="lbl">Pass-1 Mismatch Heuristic</text>
+<rect x="285" y="110" width="490" height="20" rx="4" fill="#161b22"/>
+<rect x="285" y="110" width="134.6" height="20" rx="4" fill="#6e7681"/>
+<text x="429.6" y="124" class="val">5/26 (19.2%)  FP=0</text>
+<text x="24" y="156" class="lbl">Pure K=7 Algebraic Syndrome</text>
+<rect x="285" y="142" width="490" height="20" rx="4" fill="#161b22"/>
+<rect x="285" y="142" width="215.4" height="20" rx="4" fill="#d29922"/>
+<text x="510.4" y="156" class="val">8/26 (30.8%)  FP=0</text>
+<text x="24" y="188" class="lbl">esp32-neurolora 3.43KB (FP32)</text>
+<rect x="285" y="174" width="490" height="20" rx="4" fill="#161b22"/>
+<rect x="285" y="174" width="403.8" height="20" rx="4" fill="#2ea043"/>
+<text x="698.8" y="188" class="val">15/26 (57.7%)  FP=0</text>
+<text x="24" y="220" class="lbl">esp32-neurolora 3.43KB (INT8)</text>
+<rect x="285" y="206" width="490" height="20" rx="4" fill="#161b22"/>
+<rect x="285" y="206" width="403.8" height="20" rx="4" fill="#3fb950"/>
+<text x="698.8" y="220" class="val">15/26 (57.7%)  FP=0</text>
+</svg>

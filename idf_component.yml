@@ -1,0 +1,10 @@
+version: "0.1.0"
+description: "3.4 KB int8 neural network FEC & blind multi-frame soft combiner for stock SX1262/SX1276 LoRa on ESP32-S3 (zero SDR, zero malloc)."
+url: "https://github.com/offcats/esp32-neurolora"
+targets:
+  - esp32s3
+  - esp32
+  - esp32c3
+  - esp32c6
+dependencies:
+  idf: ">=5.0"

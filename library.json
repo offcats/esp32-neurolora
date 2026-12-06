@@ -1,0 +1,18 @@
+{
+  "name": "esp32-neurolora",
+  "version": "0.1.0",
+  "description": "3.4 KB int8 neural FEC & blind multi-frame soft combiner for stock SX1262/SX1276 LoRa on ESP32-S3 — no SDR, no hardware mods, zero malloc.",
+  "keywords": ["esp32", "esp32-s3", "lora", "sx1262", "sx1276", "fec", "tinyml", "neural-network", "viterbi", "radiolib", "meshtastic"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/offcats/esp32-neurolora.git"
+  },
+  "license": "MIT",
+  "frameworks": ["arduino", "espidf"],
+  "platforms": ["espressif32", "nordicnrf52", "ststm32", "raspberrypi", "native"],
+  "build": {
+    "includeDir": "include",
+    "srcDir": "src",
+    "flags": ["-O3"]
+  }
+}
